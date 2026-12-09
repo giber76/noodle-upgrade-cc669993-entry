@@ -2,7 +2,7 @@
 # standard library only): the entry is the entry.txt beside this file,
 # and this program writes it verbatim to /output/entry.txt. The gate
 # takes UTF-8 text of 1 to 180 characters; this entry is exactly one
-# line, one sentence, 167 characters.
+# line, one sentence, 172 characters.
 #
 # Why this line: the upgrade is a technique, not another topping.
 # Blooming the seasoning sachet in smoking-hot oil before the water
@@ -12,8 +12,8 @@
 # already own (a pan, a spoonful of oil, the packet), it takes thirty
 # seconds, and it goes past the obvious egg, cheese or chilli-oil
 # additions the judge has already seen a thousand times. The sentence
-# is written to be cooked from: smoking-hot oil, glossy, smoky and
-# fierce, a hawker-stall bowl from a packet.
+# is written to be cooked from: smoking-hot oil, sizzling and smelling
+# like a street stall, a broth that's glossy, smoky and fierce.
 #
 # Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for
 # /output:
